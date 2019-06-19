@@ -12,13 +12,10 @@ Each of these 'Networkers' support the custom packet system at the heart of Scap
 
 The following code is specific to the Networker_Unity variants, however the code is exactly the same for the standard variants, but with the _Unity parts removed.
 
-Let's open a server.
+Let's open a server:
 
-***
-
-``
-Networker_Server_Unity server = new Networker_Server_Unity();
-server.Setup("NetworkName", 7777);
-server.HostServer(100, 10, "approvalcode");
+     Networker_Server_Unity server = new Networker_Server_Unity();
+     server.Setup("NetworkName", 7777);
+     server.HostServer(100, 10, "approvalcode");
 
 
