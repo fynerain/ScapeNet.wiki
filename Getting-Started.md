@@ -18,4 +18,11 @@ Let's open a server:
      server.Setup("NetworkName", 7777);
      server.HostServer(100, 10, "approvalcode");
 
+This is fairly straight forward. We make a new instance of the Networker_Server_Unity class. We run the setup method, and provide a name for the network as well as a port, in this case, '7777'. Once setup has been ran, the object stores all of the configuration data. Next is the host server method, to which we provide the following parameters (timeout, max_connections, approval_code). Once the method has been ran the server is then online, and relies on the following method being ran:
+
+Poll the server for packets (ran in while loop, or Unity's update method):
+
+      server.Update();
+
+
 
