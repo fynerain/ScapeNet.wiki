@@ -12,6 +12,8 @@ First, there are a number of default packet types (we will cover how to create n
 
 Each of the above packets are internally used by the library, but they can be manually sent if needed or desired. The test packet has no 'receivers' by default on either the client or server, but it's type has already been defined and been registered internally.
 
+
+## Sending
 Let's send a test packet to the server from the client:
 
     TestPacket packet = new TestPacket("D_Test");
