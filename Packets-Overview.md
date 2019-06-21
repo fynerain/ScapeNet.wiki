@@ -48,4 +48,4 @@ The following can be written on the server:
        return false;
      });
 
-The values returned bears little weight at the moment. However, a value of true returned on the server, will cause the packet to be sent to all connections. (simply an echo, if packets are sent this way, then the modifications done within the OnReceive method will not be sent). This can be useful for **only ** wanting to look at a received packets information, while not modifying it.
+The values returned bears little weight at the moment. However, a value of true returned on the server, will cause the packet to be sent to all connections. (simply an echo, if packets are sent this way, then the modifications done within the OnReceive method will not be sent). This can be useful for only wanting to look at a received packet's information, while not modifying it.
