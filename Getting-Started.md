@@ -12,6 +12,8 @@ Each of these 'Networkers' support the custom packet system at the heart of Scap
 
 The following code is specific to the Networker_Unity variants, however the code is exactly the same for the standard variants, but with the _Unity parts removed.
 
+
+## server
 **Let's open a server:**
 
      Networker_Server_Unity server = new Networker_Server_Unity();
@@ -25,4 +27,15 @@ This is fairly straight forward. We make a new instance of the Networker_Server_
       server.Update();
 
 
+## client
+**Let's now start a client:**
 
+     Networker_Client_Unity client= new Networker_Client_Unity();
+     client.Setup("NetworkName");
+     client.StartClient("localhost", 7777, "approvalcode");
+
+This is also straight forward. We make a new instance of the Networker_Client_Unity class. We run the setup method, and provide a name for the network. Once setup has been ran, the object stores all of the configuration data. Next is the start client method, to which we provide the following parameters (ip, port, approval_code). Once the method has been ran the client is then online, and relies on the following method being ran:
+
+**Now we need to poll the client for packets (ran in while loop, or Unity's update method):**
+
+      client.Update();
