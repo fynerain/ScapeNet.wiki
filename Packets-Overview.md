@@ -41,7 +41,7 @@ In order to retrieve the information from our received packet, the following mus
 
 The following can be written on the server:
 
-   server.OnReceive("D_Test", received => {
+    server.OnReceive("D_Test", received => {
        PacketData<TestPacket> data = new PacketData<TestPacket>(received);
        Console.WriteLine("We have received some data from the client: " + data.packet.testString);
        
