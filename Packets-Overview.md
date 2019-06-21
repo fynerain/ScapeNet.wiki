@@ -23,9 +23,9 @@ Let's send a test packet to the server from the client:
 
 If you wanted to do the reverse (eg, server to client) the following would be written:
 
-   TestPacket packet = new TestPacket("D_Test");
-   packet.testString = "I am the server!";
-   server.SendPacketToAll(packet, -1);
+    TestPacket packet = new TestPacket("D_Test");
+    packet.testString = "I am the server!";
+    server.SendPacketToAll(packet, -1);
 
 Notice the (-1) specified when sending a packet from the server to a client, this is the player id associated with the sender, a value of -1 is used when there is no forwarding from an already received connection. Let's see how to retreive the data within the packets once they have been received.
 
