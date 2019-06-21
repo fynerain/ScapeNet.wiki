@@ -28,7 +28,7 @@ This is fairly straight forward. We make a new instance of the Networker_Server_
 
 
 ## Client
-**Let's now start a client:**
+**Let's now start a client (this can be ran in the same file as the server, but the server must be ran first):**
 
      Networker_Client_Unity client = new Networker_Client_Unity();
      client.Setup("NetworkName");
