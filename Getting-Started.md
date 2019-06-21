@@ -13,7 +13,7 @@ Each of these 'Networkers' support the custom packet system at the heart of Scap
 The following code is specific to the Networker_Unity variants, however the code is exactly the same for the standard variants, but with the _Unity parts removed.
 
 
-## server
+## Server
 **Let's open a server:**
 
      Networker_Server_Unity server = new Networker_Server_Unity();
@@ -27,7 +27,7 @@ This is fairly straight forward. We make a new instance of the Networker_Server_
       server.Update();
 
 
-## client
+## Client
 **Let's now start a client:**
 
      Networker_Client_Unity client= new Networker_Client_Unity();
