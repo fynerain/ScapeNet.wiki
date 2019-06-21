@@ -11,7 +11,7 @@ First, there are a number of default packet types (we will cover how to create n
 - PositionRotation Packet (D_PositionRotation)
 - OnConnect Packet (D_OnConnect)
 
-Each of the above packets are internally used by the library, but they can be manually sent if needed or desired. The test packet has no 'receivers' by default on either the client or server, but it's type has already been defined and been registered internally.
+Each of the above packets are internally used by the library, and so should mostly be ignored( but they can be manually sent if needed or desired). The test packet has no 'receivers' by default on either the client or server, but it's type has already been defined and been registered internally.
 
 
 ## Sending Packets
