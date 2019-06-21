@@ -30,7 +30,7 @@ This is fairly straight forward. We make a new instance of the Networker_Server_
 ## Client
 **Let's now start a client:**
 
-     Networker_Client_Unity client= new Networker_Client_Unity();
+     Networker_Client_Unity client = new Networker_Client_Unity();
      client.Setup("NetworkName");
      client.StartClient("localhost", 7777, "approvalcode");
 
