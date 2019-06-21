@@ -39,3 +39,5 @@ This is also straight forward. We make a new instance of the Networker_Client_Un
 **Now we need to poll the client for packets (ran in while loop, or Unity's update method):**
 
       client.Update();
+
+The client and server are now connected! We can proceed further in the wiki to see how to setup custom packets, and behaviours!
