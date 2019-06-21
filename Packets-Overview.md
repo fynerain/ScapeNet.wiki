@@ -3,7 +3,7 @@ This will follow using a default packet type, known as the **TestPacket**, its s
 
 First, there are a number of default packet types (we will cover how to create new ones in the following page), they are as follows:
 
-(Parenthesis denote packet name, eg, internally a test packet has the name "D_Test")
+**(Parenthesis denote packet name, eg, internally a test packet has the name "D_Test")**
 - Test Packet (D_Test)
 - Connection Packet (D_Connection)
 - Instantiate Packet (D_Instantiate)
