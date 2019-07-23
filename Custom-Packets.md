@@ -30,3 +30,7 @@ public class TestPacket : Packet<TestPacket>
        
 }
 ```
+
+'OpenPacketFromMessage' is called when the packet is received. This expects a returned packet, with the information from the message. For each thing that is written to the packet in the ;PackPacketIntoMessage' method, 'OpenPacketFromMessage' expects you to read each field to a packet object.
+
+'PackPacketIntoMessage' is called before a packet is packaged and sent. It requires you to write each field to the message, and return said message.
