@@ -10,25 +10,23 @@ Here is the definition for the TestPacket:
 ```c#
 public class TestPacket : Packet<TestPacket>
 {
-        public string testString;
+    public string testString;
 
-        public TestPacket(string packet_name) : base(packet_name){}
+    public TestPacket(string packet_name) : base(packet_name){}
 
-        public override TestPacket OpenPacketFromMessage(NetIncomingMessage msg)
-        {
-            TestPacket packet = new TestPacket(packet_identifier)
-            {
-                testString = msg.ReadString()
-            };
+    public override TestPacket OpenPacketFromMessage(NetIncomingMessage msg)
+    {
+        TestPacket packet = new TestPacket(packet_identifier);       
+        packet.testString = msg.ReadString()      
 
-            return packet;
-        }
+    return packet;
+    }
 
-        public override NetOutgoingMessage PackPacketIntoMessage(NetOutgoingMessage msg,  TestPacket packet)
-        {
-            msg.Write(packet.testString);
-            return msg;
-        }
+    public override NetOutgoingMessage PackPacketIntoMessage(NetOutgoingMessage msg,  TestPacket packet)
+    {
+        msg.Write(packet.testString);
+        return msg;
+    }
        
 }
 ```
