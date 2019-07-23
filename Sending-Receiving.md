@@ -1,3 +1,5 @@
+## Sending & Receiving Packets
+
 Now we will proceed to sending packets, both from the server to the client, and the client to the server.
 This will follow using a default packet type, known as the **TestPacket**, its structure allows it to hold a single string.
 
