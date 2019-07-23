@@ -40,7 +40,7 @@ This is also straight forward. We make a new instance of the Networker_Client_Un
 
       client.Update();
 
-**The client and server are now connected!** We can proceed further in the wiki to see how to setup custom packets, and behaviours!
+**The client and server are now connected!**
 
 ## Sending & Receiving Packets
 
