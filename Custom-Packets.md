@@ -1,5 +1,6 @@
 Creating your own packet type is easy, but to make it even easier i would simply copy and paste one of the pre-existing packets, and modify it to your own.
 
+```c#
 public class TestPacket : Packet<TestPacket>
     {
         public string testString;
@@ -23,3 +24,4 @@ public class TestPacket : Packet<TestPacket>
         }
        
     }
+```
