@@ -59,7 +59,7 @@ First, there are a number of default packet types (we will cover how to create n
 Each of the above packets are internally used by the library, and so should mostly be ignored (but they can be manually sent if needed, or desired). There are no 'receivers' for a test packet by default on either the client or server, but it's type has already been defined and been registered internally.
 
 
-## Sending Packets
+## Sending
 Let's send a test packet to the server from the client:
 
     TestPacket packet = new TestPacket("Test");
@@ -74,7 +74,7 @@ If you wanted to do the reverse (eg, server to client) the following would be wr
 
 All packets take in a string within their respective constructors. This string is the **packet identifier**, and it is used to name the packet. This name is used when receiving packets. Notice the (-1) specified when sending a packet from the server to a client, this is the player id associated with the sender (Only used in the Unity variants), a value of -1 is used when there is no forwarding from an already received connection. Let's see how to retrieve the data within the packets once they have been received.
 
-## Retrieving Data From Packets
+## Receiving
 In order to retrieve the information from our received packet, the following must be written:
 
      client.OnReceive("Test", received => {
