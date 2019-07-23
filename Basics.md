@@ -16,29 +16,35 @@ The following code is specific to the Networker_Unity variants, however the code
 ## Server
 **Let's open a server:**
 
-     Networker_Server_Unity server = new Networker_Server_Unity();
-     server.Setup("NetworkName", 7777);
-     server.HostServer(100, 10, "approvalcode");
-
+```c#
+Networker_Server_Unity server = new Networker_Server_Unity();
+server.Setup("NetworkName", 7777);
+server.HostServer(100, 10, "approvalcode");
+```
 This is fairly straight forward. We make a new instance of the Networker_Server_Unity class. We run the setup method, and provide a name for the network as well as a port, in this case, '7777'. Once setup has been ran, the object stores all of the configuration data. Next is the host server method, to which we provide the following parameters (timeout, max_connections, approval_code). Once the method has been ran the server is then online, and relies on the following method being ran:
 
 **Now we need to poll the server for packets (ran in while loop, or Unity's update method):**
 
-      server.Update();
-
+```c#
+server.Update();
+```
 
 ## Client
 **Let's now start a client (this can be ran in the same file as the server, but the server must be ran first):**
 
-     Networker_Client_Unity client = new Networker_Client_Unity();
-     client.Setup("NetworkName");
-     client.StartClient("localhost", 7777, "approvalcode");
+```c#
+Networker_Client_Unity client = new Networker_Client_Unity();
+client.Setup("NetworkName");
+client.StartClient("localhost", 7777, "approvalcode");
+```
 
 This is also straight forward. We make a new instance of the Networker_Client_Unity class. We run the setup method, and provide a name for the network. Once setup has been ran, the object stores all of the configuration data. Next is the start client method, to which we provide the following parameters (ip, port, approval_code). Once the method has been ran the client is then online, and relies on the following method being ran:
 
 **Now we need to poll the client for packets (ran in while loop, or Unity's update method):**
 
-      client.Update();
+```c#
+client.Update();
+```
 
 **The client and server are now connected!**
 
