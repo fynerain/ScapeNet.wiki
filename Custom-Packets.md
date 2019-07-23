@@ -19,7 +19,7 @@ public class TestPacket : Packet<TestPacket>
         TestPacket packet = new TestPacket(packet_identifier);       
         packet.testString = msg.ReadString()      
 
-    return packet;
+        return packet;
     }
 
     public override NetOutgoingMessage PackPacketIntoMessage(NetOutgoingMessage msg,  TestPacket packet)
