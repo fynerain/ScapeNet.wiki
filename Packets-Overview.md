@@ -26,7 +26,7 @@ If you wanted to do the reverse (eg, server to client) the following would be wr
     packet.testString = "I am the server!";
     server.SendPacketToAll(packet, -1);
 
-Notice the (-1) specified when sending a packet from the server to a client, this is the player id associated with the sender (Only used in the Unity variants), a value of -1 is used when there is no forwarding from an already received connection. Let's see how to retrieve the data within the packets once they have been received.
+All packets take in a string within their respective constructors. This string is the **packet identifier**, and it is used to name the packet. This name is used when receiving packets. Notice the (-1) specified when sending a packet from the server to a client, this is the player id associated with the sender (Only used in the Unity variants), a value of -1 is used when there is no forwarding from an already received connection. Let's see how to retrieve the data within the packets once they have been received.
 
 ## Retrieving Data From Packets
 In order to retrieve the information from our received packet, the following must be written:
