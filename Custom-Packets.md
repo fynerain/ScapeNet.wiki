@@ -9,7 +9,7 @@ Here is the definition for the TestPacket:
 
 ```c#
 public class TestPacket : Packet<TestPacket>
-    {
+{
         public string testString;
 
         public TestPacket(string packet_name) : base(packet_name){}
@@ -30,5 +30,5 @@ public class TestPacket : Packet<TestPacket>
             return msg;
         }
        
-    }
+}
 ```
