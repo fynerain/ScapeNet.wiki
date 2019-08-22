@@ -1,6 +1,6 @@
 ## ScapeNet can be used entirely independently, but is built with Unity in mind.
 
-Setting up a connection with ScapeNet is easy, but there are a few different approaches, which depends on what you are creating. ScapeNet uses something called **'Networkers'**, these are basically, the Lidgren side of the library. They interact directly with Lidgren to sort all packets that are received and send the appropriate ones where they need to go. In the future you will be able to customise these easily with no, or very little Lidgren knowledge. 
+Setting up a connection with ScapeNet is easy, but there are a few different approaches, which depend on what you are creating. ScapeNet uses something called **'Networkers'**, these are basically, the Lidgren side of the library. They interact directly with Lidgren to sort all packets that are received and send the appropriate ones where they need to go. In the future you will be able to customise these easily with no, or very little Lidgren knowledge. 
 
 Four Networkers are included by default, there are two for the client, and two for the server:
 * Networker_Client
