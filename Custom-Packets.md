@@ -71,7 +71,6 @@ Let's create a custom packet, which can store an int, a string and a float.
 ```
 
 With a connected client, we can simply do the following to send to the server.
-
 ```c#
 IntStringFloat packet = new IntStringFloat("Example");
 packet.int = 10;
@@ -82,9 +81,8 @@ client.SendPacketToServer(packet);
 ```
 
 This can then be received on the serverside:
-
 ```c#
- srv.OnReceive("Example", packetObj => {
+ server.OnReceive("Example", packetObj => {
                 PacketData<IntStringFloat> isfPacketData = new PacketData<IntStringFloat>(packetObj);
                 Console.WriteLine("Received Int: " + isfPacketData.packet.int);
                 Console.WriteLine("Received Int: " + isfPacketData.packet.string);
@@ -92,5 +90,12 @@ This can then be received on the serverside:
 
                 return true;
 });
-'''
+```
 
+Both the client and server have send and receive functions.
+
+As you can see, this is a quite simple process. There are a few things to touch on.
+
+"Example" is simply the name given to this packet, and is the packet the corresponding client or server's receive function looks for. This is defined above, and this name can be any string.
+
+PacketData is a small wrapped used to easily access the received data. This is passed the data received from the method. 
