@@ -83,12 +83,13 @@ client.SendPacketToServer(packet);
 This can then be received on the serverside:
 ```c#
  server.OnReceive("Example", packetObj => {
-                PacketData<IntStringFloat> isfPacketData = new PacketData<IntStringFloat>(packetObj);
-                Console.WriteLine("Received Int: " + isfPacketData.packet.int);
-                Console.WriteLine("Received Int: " + isfPacketData.packet.string);
-                Console.WriteLine("Received Int: " + isfPacketData.packet.float);
+       PacketData<IntStringFloat> isfPacketData = new PacketData<IntStringFloat>(packetObj);
 
-                return true;
+       Console.WriteLine("Received Int: " + isfPacketData.packet.int);
+       Console.WriteLine("Received Int: " + isfPacketData.packet.string);
+       Console.WriteLine("Received Int: " + isfPacketData.packet.float);
+
+       return true;
 });
 ```
 
@@ -98,4 +99,4 @@ As you can see, this is a quite simple process. There are a few things to touch 
 
 "Example" is simply the name given to this packet, and is the packet the corresponding client or server's receive function looks for. This is defined above, and this name can be any string.
 
-PacketData is a small wrapped used to easily access the received data. This is passed the data received from the method. 
+PacketData is a small wrapped used to easily access the received data. This is passed the data received from the method and then allows you access to the information contained in the packet. Including sender information.
