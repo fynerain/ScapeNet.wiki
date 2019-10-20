@@ -70,6 +70,12 @@ Let's create a custom packet, which can store an int, a string and a float.
     }
 ```
 
+Once the packet is declared, we need to tell ScapeNet it exists. This should only be ran once. Of the client and server have seperate code, then it must be ran once on both. 
+
+```c#
+ScapeNet.AddPacketType(typeof(IntStringFloat));
+```
+
 With a connected client, we can simply do the following to send to the server.
 ```c#
 IntStringFloat packet = new IntStringFloat("Example");
