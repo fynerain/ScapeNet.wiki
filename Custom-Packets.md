@@ -105,6 +105,6 @@ As you can see, this is a quite simple process. There are a few things to touch 
 
 "Example" is simply the name given to this packet, and is the packet the corresponding client or server's receive function looks for. This is defined above, and this name can be any string.
 
-PacketData is a small wrapped used to easily access the received data. This is passed the data received from the method and then allows you access to the information contained in the packet. Including sender information.
+PacketData is a small wrapper used to easily access the received data. This is passed the data received from the method and then allows you access to the information contained in the packet. Including sender information.
 
 Currently, the boolean returned on the receive method does nothing. Future updates to the library will include some functionality for this.
