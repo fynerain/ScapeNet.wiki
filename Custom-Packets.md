@@ -1,4 +1,4 @@
-Creating your own packet type is easy, but to make it even easier i would simply copy and paste one of the pre-existing packets, and modify it to your own.
+Creating your own packet type is easy, but to make it even easier i would simply copy and paste one of the pre-existing packets, and modify it to what you need.
 
 First, here are some simple rules about creating a packet:
 - A packet must inherit Packet<classname>
